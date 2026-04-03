@@ -40,9 +40,59 @@
       button:hover {
         background-color: #1557b0;
       }
+      .navbar{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background-color: #9B489B;
+        padding: 10px 20px;
+        color: white;
+        border-radius: 8px;
+      }
+      .nav-links{
+        display: flex;
+        list-style: none;
+        margin: 0;
+        padding: 0;
+      }
+      .nav-links li{
+        margin-left: 20px;
+      }
+      .project-list{
+        display: flex;
+      }
+      .project-list li{
+        
+        justify-content: center;
+        border: 1px solid #ccc;
+        padding: 10px;
+      }
+      /* This rule only triggers when the screen is 600px wide or smaller */
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column; /* Stacks the logo and links vertically */
+    }
+
+    .nav-links {
+        margin-top: 15px;
+        justify-content: center; /* Centers the links on mobile */
+    }
+
+    .nav-links li {
+        margin: 0 10px; /* Adjusts spacing for small screens */
+    }
+}
     </style>
   </head>
   <body>
+    <nav class="navbar">
+        <div class="logo">OpulenX</div>
+        <ul class="nav-links">
+            <li>Home</li>
+            <li>About</li>
+            <li>Contact</li>
+        </ul>
+    </nav>
     <img
       src="https://images.pexels.com/photos/35550304/pexels-photo-35550304.jpeg"
       alt="logo"
@@ -52,7 +102,7 @@
     <p>I am building the foundation for my future tech startups.</p>
 
     <h3>Phase 1: Skill-Building Projects.</h3>
-    <ul>
+    <ul class="project-list">
       <li>
         <a href="https://www.google.com/?zx=1775066011227">Link-in Bio page</a>
       </li>
